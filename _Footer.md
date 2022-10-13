@@ -1,0 +1,1 @@
+© Eivind Bøhler 2021-2022. Released under the [GNU General Public License v3.0](https://github.com/eivindbohler/tinyllama/blob/main/LICENSE)
