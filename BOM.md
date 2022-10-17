@@ -43,12 +43,12 @@ The parts listed under "suggested source" are tested and verified to work with t
 | FB1,FB2 | Filter bead |   | 0805 | 2 | [LCSC:C1017](https://www.lcsc.com/product-detail/Ferrite-Beads_Sunlord-GZ2012D601TF_C1017.html) |
 | J1 | Micro-B USB connector |   |   | 1 | [LCSC:C132563](https://www.lcsc.com/product-detail/USB-Connectors_Amphenol-ICC-10118194-0001LF_C132563.html) |
 | J2 | Mini-PCIe connector |   |   | 1 | [LCSC:C186111](https://www.lcsc.com/product-detail/Card-Edge-Connectors_TE-Connectivity-2041119-2_C186111.html) |
-| J3 | MicroSD conn |   |   | 1 | [LCSC:C91145](https://www.lcsc.com/product-detail/SD-Card-Connectors_Korean-Hroparts-Elec-TF-01A_C91145.html) |
+| J3 | MicroSD connector |   |   | 1 | [LCSC:C91145](https://www.lcsc.com/product-detail/SD-Card-Connectors_Korean-Hroparts-Elec-TF-01A_C91145.html) |
 | J4 | 2xType A USB connector |   |   | 1 | [LCSC:C12049](https://www.lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-907-111A1022D10200_C12049.html) |
-| J5 | 2x20pin 2.54mm recepticle |   |   | 1 | [LCSC:C169819](https://www.lcsc.com/product-detail/Female-Headers_Ckmtw-Shenzhen-Cankemeng-B-2200S40P-B120_C169819.html) |
+| J5 | 2x20pin 2.54mm receptacle |   |   | 1 | [LCSC:C169819](https://www.lcsc.com/product-detail/Female-Headers_Ckmtw-Shenzhen-Cankemeng-B-2200S40P-B120_C169819.html) |
 | J6 | 3.5mm audio jack |   |   | 1 | [LCSC:C95463](https://www.lcsc.com/product-detail/Audio-Connectors_Korean-Hroparts-Elec-PJ-313D-6A_C95463.html) |
 | JP1,P3,P5 | 1x3pin header |   |   | 3 | [LCSC:C124376](https://www.lcsc.com/product-detail/Pin-Headers_Ckmtw-Shenzhen-Cankemeng-B-2100S03P-A110_C124376.html) |
-| P1 | 4x32pin header |   |   | 1 | [DMP](https://shop.dmp.com.tw/INT/products/89) |
+| P1 | 2x32pin header (x2) |   |   | 1 | [DMP](https://shop.dmp.com.tw/INT/products/89) |
 | P2 | DE9M connector |   |   | 1 | [LCSC:C75750](https://www.lcsc.com/product-detail/D-Sub-DVI-HDMI-Connectors_CONNFLY-Elec-DS1037-09MNAKT74-0CC_C75750.html) |
 | P4 | 1x4pin header |   |   | 1 | [LCSC:C124378](https://www.lcsc.com/product-detail/Pin-Headers_Ckmtw-Shenzhen-Cankemeng-B-2100S04P-A110_C124378.html) |
 | Q1 | NPN BJT transistor |   | SOT-23-3 | 1 | [LCSC:C2146](https://www.lcsc.com/product-detail/Bipolar-Transistors-BJT_Jiangsu-Changjing-Electronics-Technology-Co-Ltd-S8050-J3Y_C2146.html) |
