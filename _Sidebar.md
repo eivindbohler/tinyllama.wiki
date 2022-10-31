@@ -6,4 +6,6 @@
 
 ### [[⚙️ Configuration|Configuration]]
 
+### [[🧰 Case|Case]]
+
 ### [[❓ FAQ|FAQ]]
