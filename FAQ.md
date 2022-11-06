@@ -16,6 +16,9 @@
 | MT32/MIDI | C7, C20, C21, C32, C33, R17-R21, R23-R25, J5, SW3, SW4, P4, GY-PCM5102, Raspberry Pi Zero 2 W |
 | MicroSD | C12, R1-R6, R27-R30, J3 - Note: R26 needs to be kept in place |
 
+❓ My USB mouse isn't working!  
+✅ Unfortunately, there seems to be issues with the OHCI (USB 1.1) stack, I'm still not sure if this is a software/BIOS miconfiguration/bug or a hardware issue in the Vortex86EX chip itself. EHCI (USB 2.0) works well though, so if you don't have a mouse that works when connected directly to one of the TinyLlama's USB ports, try connecting a USB 2.0 hub (doesn't have to be externally powered), and plug the mouse into that instead. It should work. Also, don't forget to run `CTMOUSE` in DOS (obviously)! :)
+
 ❓ Where can I buy a TinyLlama?  
 ✅ Take a look [here](https://github.com/eivindbohler/tinyllama/wiki/assembly#buying-decisions).
 
